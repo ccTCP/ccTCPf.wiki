@@ -1,4 +1,11 @@
-IPv4
-============
+#IPv4
+#### L3 function set for sending and receiving packets and getting or setting L3 address information.
 
-L3 function set for getting and setting L3 values as well as sending and recieving packets.
+#####Available Functions:
+
+~~~lua
+send(dstAddr,srcAddr,data,flags)
+receive()
+getAddressInfo(address,rtnAddr,index)
+getBinaryAddress()
+~~~
