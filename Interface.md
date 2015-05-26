@@ -26,8 +26,10 @@ Usage: `Interface.close(side)`
 
 ###`send`
 
-This method sends the specified message.
+This method sends the specified message. The modem that will be use does *not* have to be open.
 
-Usage: `Interface.send()`
+Usage: `Interface.send(data,side)`  
+@data: the string that will be sent
+@side: the modem that should be used
 
 ##Variables
