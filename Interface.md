@@ -24,4 +24,10 @@ The name of the method says it all. Works in the same way open does.
 Usage: `Interface.close(side)`  
 @side: defines which side should be closed
 
+###`send`
+
+This method sends the specified message.
+
+Usage: `Interface.send()`
+
 ##Variables
