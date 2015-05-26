@@ -14,7 +14,7 @@ Usage: `Interface.wrap()`
 
 The open method tells the specified modem that it should listen to `modem_message` events.
 
-Usage: `Interface.open(side)`
+Usage: `Interface.open(side)`  
 @side: defines which side should be opened
 
 ##Variables
