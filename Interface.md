@@ -32,4 +32,8 @@ Usage: `Interface.send(data,side)`
 @data: the string that will be sent
 @side: the modem that should be used
 
-##Variables
+###`receive`
+
+The receive method is generally called by the Ethernet layer. It waits for a `modem_message` and returns the massage itself and the interface.
+
+Usage: `Interface.receive()`
